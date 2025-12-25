@@ -1,0 +1,24 @@
+# HyperClovaX Chat API Requirements
+# Install with: pip install -r requirements.txt
+
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+python-multipart
+openai
+slowapi
+pymilvus
+joblib
+scikit-learn
+seaborn
+pandas
+numpy
+# Authentication & Database
+sqlalchemy>=2.0.0
+psycopg2-binary
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic>=2.0.0
+pydantic-settings
+email-validator
+
