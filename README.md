@@ -9,11 +9,6 @@
 VigiPay is an intelligent banking platform that integrates **Scam Checking**, **AI Automation**, and **Multimodal Interaction** (text, voice, image) to deliver a safer and smarter online banking experience.  
 It combines **fraud detection models**, **agentic chatbot workflows**, and **multimodal analysis** to help users verify transactions, detect scam messages, and automate financial tasks.
 
-## App URL
-
-**Live Application:** **[https://vigipay.duckdns.org](https://vigipay.duckdns.org)**
----
-
 ## 🚀 Key Features
 
 ### 💸 Real-Time Transaction Flow Safety
